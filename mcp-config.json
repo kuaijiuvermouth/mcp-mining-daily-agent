@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "mining-news": {
+      "command": "python",
+      "args": ["servers/news-server/server.py"],
+      "env": {}
+    },
+    "mining-market": {
+      "command": "python",
+      "args": ["servers/market-server/server.py"],
+      "env": {}
+    },
+    "mining-geology": {
+      "command": "python",
+      "args": ["servers/geology-server/server.py"],
+      "env": {}
+    }
+  }
+}
